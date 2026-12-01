@@ -19,7 +19,7 @@ Update the version and changelog together, run CI, and tag the reviewed commit. 
 
 ```sh
 npm pack
-bash scripts/check-consumer.sh "$PWD/mcp-dispatch-0.1.0.tgz"
+bash scripts/check-consumer.sh "$PWD/mcp-dispatch-0.1.1.tgz"
 ```
 
 Use the version from `package.json` in the filename, tag, and release notes. Verify the public tarball URL with a clean install after publishing.

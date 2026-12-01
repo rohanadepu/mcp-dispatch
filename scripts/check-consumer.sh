@@ -18,6 +18,6 @@ cp "$repo_dir/test/consumer.mts" "$scratch/consumer.mts"
 node "$scratch/consumer.mjs"
 
 npm --prefix "$scratch" install --ignore-scripts --no-audit --no-fund \
-  @modelcontextprotocol/client@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.3.6
+  @modelcontextprotocol/client@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.6.7
 MCP_DISPATCH_EXAMPLE="$scratch/node_modules/mcp-dispatch/examples/observatory.mjs" \
   node --test "$repo_dir/test/example.test.mjs"

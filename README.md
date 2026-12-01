@@ -7,8 +7,8 @@ MCP Dispatch lets an MCP host choose how to expose tools before its first model 
 In a Node.js project, install the package from GitHub Releases. The second command adds the SDK and schema library used by the bundled example.
 
 ```sh
-npm install https://github.com/rohanadepu/mcp-dispatch/releases/download/v0.1.0/mcp-dispatch-0.1.0.tgz
-npm install @modelcontextprotocol/client@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.3.6
+npm install https://github.com/rohanadepu/mcp-dispatch/releases/download/v0.1.1/mcp-dispatch-0.1.1.tgz
+npm install @modelcontextprotocol/client@2.4.0 @modelcontextprotocol/server@2.4.0 zod@4.6.7
 node node_modules/mcp-dispatch/examples/observatory.mjs
 ```
 

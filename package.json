@@ -1,6 +1,6 @@
 {
   "name": "mcp-dispatch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Model-agnostic routing for MCP hosts: Direct MCP, tool discovery, or Code Mode.",
   "type": "module",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "typescript": "5.9.3",
-    "zod": "4.3.6"
+    "zod": "4.6.7"
   },
   "publishConfig": { "access": "public" }
 }
