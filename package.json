@@ -1,0 +1,34 @@
+{
+  "name": "mcp-dispatch",
+  "version": "0.1.0",
+  "description": "Model-agnostic routing for MCP hosts: Direct MCP, tool discovery, or Code Mode.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rohanadepu/mcp-dispatch.git"
+  },
+  "keywords": ["mcp", "model-context-protocol", "routing", "tool-discovery", "code-mode"],
+  "engines": { "node": ">=22" },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist/", "examples/*.mjs"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "example": "node examples/observatory.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "typescript": "5.9.3",
+    "zod": "4.3.6"
+  },
+  "publishConfig": { "access": "public" }
+}
