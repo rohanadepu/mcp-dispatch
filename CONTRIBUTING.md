@@ -15,7 +15,7 @@ The core library is a pure routing policy. Keep protocol clients, model calls, t
 
 ## Release
 
-Update the version and changelog together, run CI, and tag the reviewed commit. Pack that checkout and attach the tarball to the matching GitHub Release after verifying a consumer install.
+Update the version and changelog together, run CI, and tag the reviewed commit. Pack that checkout and verify a consumer install. Publish a GitHub Release for the matching tag. The release workflow builds the tagged checkout, verifies the package in a clean project, and attaches the tarball.
 
 ```sh
 npm pack
